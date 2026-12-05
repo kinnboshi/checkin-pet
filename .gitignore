@@ -1,0 +1,20 @@
+# 运行时数据（在 %APPDATA%\CheckinPet\，正常不会出现在仓库里）
+state.json
+chat.json
+chat-history.json
+error.log
+*.log
+*.broken-*
+
+# 本地/临时产物
+*.tmp
+*.bak
+*.zip
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# 权限修复与试听素材，不入库
+tools/acl-recovery/
+tools/voice-samples/

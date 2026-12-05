@@ -1,0 +1,24 @@
+{
+  "voice": "zh-CN-liaoning-XiaobeiNeural",
+  "label": "俏皮的（Xiaobei）",
+  "pitch": "+4%",
+  "rate": "-8%",
+  "files": {
+    "喵…摸摸头嘛": "liaoning-xiaobei-01.mp3",
+    "抱一下下，就一下下": "liaoning-xiaobei-02.mp3",
+    "你在忙什么呀，看看我嘛": "liaoning-xiaobei-03.mp3",
+    "我乖乖的，给我顺顺毛好不好": "liaoning-xiaobei-04.mp3",
+    "肚子有点饿了，想要小鱼干": "liaoning-xiaobei-05.mp3",
+    "再陪我五分钟嘛，就五分钟": "liaoning-xiaobei-06.mp3",
+    "我趴在你旁边，不许赶我走": "liaoning-xiaobei-07.mp3",
+    "你都不理我…我先睡一会儿": "liaoning-xiaobei-08.mp3",
+    "今天也最喜欢你了": "liaoning-xiaobei-09.mp3",
+    "尾巴给你摸，只能摸一下": "liaoning-xiaobei-10.mp3",
+    "打个滚给你看，开心一点嘛": "liaoning-xiaobei-11.mp3",
+    "喵呜～夸夸我": "liaoning-xiaobei-12.mp3",
+    "有点冷，想钻到你手心里": "liaoning-xiaobei-13.mp3",
+    "我刚抓到了一只会动的光标": "liaoning-xiaobei-14.mp3",
+    "盯着你看好久啦，回头看看我": "liaoning-xiaobei-15.mp3",
+    "轻轻蹭你一下，不许嫌我烦": "liaoning-xiaobei-16.mp3"
+  }
+}
