@@ -1,4 +1,4 @@
-﻿> 这是 [打卡小猫](../README.md) 的详细使用手册。安装与安全说明见根目录 README。
+> 这是 [打卡小猫](../README.md) 的详细使用手册。安装与安全说明见根目录 README。
 
 # 使用手册
 
@@ -120,3 +120,18 @@
 撒娇语音的开关存在 `settings.voice`（右键菜单点一下就自动保存），选中的音色包存在 `settings.voicePack`；
 20:30 提醒的开关和当天是否已提醒存在 `settings.nudge` / `settings.nudgeDay`，
 小猫记住的等级存在 `settings.levelSeen`。
+
+## 卸载
+
+1. 右键小猫 →「退出」。
+2. 双击 `desktop-pet\uninstall.cmd`，或运行：
+
+   ```powershell
+   powershell -NoProfile -ExecutionPolicy Bypass -File desktop-pet\uninstall.ps1
+   ```
+
+   它会取消开机自启，并问你要不要连 `%APPDATA%\CheckinPet` 一起删（默认保留；
+   选择删除时会移入回收站，可以还原）。
+3. 删除整个项目文件夹。
+
+程序本身不写注册表、不装服务，删掉文件夹就干净了；唯一会留下的是上面那个数据目录。

@@ -100,6 +100,22 @@ Key 的取用顺序：`chat.json` 里的 `apiKey` → 环境变量（默认 `DEE
 
 完整的威胁模型、已知取舍和漏洞报告方式见 **[SECURITY.md](SECURITY.md)**。
 
+## 卸载
+
+1. 右键小猫 →「退出」。
+2. 运行 `desktop-pet\uninstall.ps1`：
+   - 双击 `desktop-pet\uninstall.cmd`，或在 PowerShell 里：
+
+     ```powershell
+     powershell -NoProfile -ExecutionPolicy Bypass -File desktop-pet\uninstall.ps1
+     ```
+
+   - 它会取消开机自启，并询问要不要连数据一起删（**默认保留**；选择删除时数据会移入回收站，可以还原）。
+3. 删除整个项目文件夹。
+
+数据都在 `%APPDATA%\CheckinPet`：打卡记录、日记、对话历史，以及明文保存的 API Key。
+不想留就选删除；只想清 Key 也可以只删 `chat.json`。
+
 ## 开发与测试
 
 ```powershell
@@ -134,6 +150,8 @@ desktop-pet/
   pet-entrance.ps1  开机登场动画
   pet-stamp.ps1     猫爪印与周记录批条
   start-pet.vbs     无控制台启动
+  uninstall.ps1     卸载：取消开机自启 + 可选清数据（进回收站）
+  uninstall.cmd     双击运行卸载脚本
   voice/            预生成的撒娇配音（每个音色一个目录）
 tools/
   pet-core-test.ps1  数据层测试
