@@ -1,7 +1,6 @@
 # 打卡小猫 · Checkin Pet
 
-> 一只盖在所有窗口最上面的小黑猫：你把今天的事勾掉，它记分、写日记、偶尔撒个娇；
-> 断签几天回来，它先说「回来就好」，而不是翻旧账。
+>全部由dsh完成 一只盖在所有窗口最上面的小黑猫：你把今天的事勾掉，它记分、写日记、偶尔撒个娇；。
 >
 > A tiny always-on-top desk cat for Windows that makes checking in on your goals a little less lonely.
 
